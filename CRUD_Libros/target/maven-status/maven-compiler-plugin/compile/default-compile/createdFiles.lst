@@ -1,0 +1,6 @@
+ado\LibroADO.class
+controlador\LibroServlet.class
+com\miempresa\crud_libros\resources\JakartaEE11Resource.class
+conexion\Conexion.class
+modelo\Libro.class
+com\miempresa\crud_libros\JakartaRestConfiguration.class
